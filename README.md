@@ -1,21 +1,12 @@
-# Aethera — Immersive Spaces, Invisible Technology
+# Aethera – Immersive Spaces, Invisible Technology
 
-Aethera is a modern, design-focused landing page concept for a luxury architectural technology studio. It explores the idea of integrating technology seamlessly into living spaces through ambient lighting, concealed interaction systems and architectural acoustics.
+Aethera is a landing page concept for a luxury architectural technology studio. The idea is to show how technology can blend into modern living spaces through ambient lighting, hidden controls, and architectural design.
 
-The project combines a minimal visual identity, editorial-style typography, immersive imagery and a responsive layout to present a premium digital experience.
+I built this project with a focus on clean layouts, typography, colours, and responsive design.
 
-## ✨ Highlights
+## Technologies
 
-- **Modern Landing Page:** A visually rich hero section with a clear brand identity and editorial-style layout.
-- **Ambient Technology Concept:** Showcases ideas such as hidden touch controls, adaptive lighting and integrated acoustic systems.
-- **Responsive Design:** Layout adapts across desktop, tablet and mobile screen sizes.
-- **Interactive UI Elements:** Navigation, call-to-action buttons, service cards and newsletter interface.
-- **Visual Design:** Minimal colour palette, refined typography, layered sections and subtle hover effects.
-- **Reusable Components:** Structured React components for cleaner and more maintainable frontend development.
-
-## 🛠️ Tech Stack
-
-- React 19
+- React
 - TypeScript
 - Vite
 - Tailwind CSS
@@ -23,38 +14,37 @@ The project combines a minimal visual identity, editorial-style typography, imme
 - Radix UI
 - Lucide React
 
-## 📂 Project Structure
+## Features
 
-```text
-etheral-aethera-glow/
-├── public/
-│   └── favicon.png
-├── src/
-│   ├── assets/
-│   │   └── hero-space.jpg
-│   ├── components/
-│   │   └── ui/
-│   ├── hooks/
-│   ├── lib/
-│   ├── routes/
-│   │   ├── __root.tsx
-│   │   └── index.tsx
-│   ├── router.tsx
-│   ├── server.ts
-│   ├── start.ts
-│   └── styles.css
-├── package.json
-└── vite.config.ts
-```
+- Responsive landing page
+- Modern hero section with architectural imagery
+- Service cards for ambient technology concepts
+- Minimal colour palette and typography
+- Navigation and call-to-action sections
+- Newsletter interface
+- Reusable React components
 
-## 🚀 Getting Started
+## The Process
 
-### Prerequisites
+I started by creating the overall layout and visual direction for Aethera. I used React and Tailwind CSS to build the different sections and styled them with a minimal design approach.
 
-- Node.js
-- npm
+I focused on making the page look clean and consistent across different screen sizes.
 
-### Installation
+## What I Learned
+
+- Building responsive layouts using React and Tailwind CSS.
+- Working with reusable components.
+- Improving UI design and typography.
+- Organising a frontend project using TypeScript.
+
+## How Can It Be Improved?
+
+- Add working navigation and page sections.
+- Connect the newsletter form to a backend.
+- Add more animations and interactions.
+- Create additional pages for the studio and its services.
+
+## Running the Project
 
 Clone the repository:
 
@@ -62,7 +52,7 @@ Clone the repository:
 git clone https://github.com/Shivsai14/etheral-aethera-glow.git
 ```
 
-Navigate to the project directory:
+Navigate to the project folder:
 
 ```bash
 cd etheral-aethera-glow
@@ -80,24 +70,11 @@ Start the development server:
 npm run dev
 ```
 
-Open the local URL displayed in your terminal to view the application.
-
-### Production Build
-
-```bash
-npm run build
-```
-
-## 🎯 Project Objective
-
-The objective of Aethera is to explore how thoughtful frontend development and visual design can communicate the concept of invisible technology in modern architectural environments.
-
-It focuses on creating a clean, immersive and premium web experience while maintaining a structured and reusable frontend codebase.
-
-## 📌 Project Status
-
-Frontend concept and landing-page prototype.
+Open the local URL shown in the terminal.
 
 ---
 
-**Built with creativity and attention to detail.**
+**Built by Shivsai**
+<img width="1900" height="927" alt="image" src="https://github.com/user-attachments/assets/dc1e17a0-7e13-468a-bebc-ce8c25042bb4" />
+
+
